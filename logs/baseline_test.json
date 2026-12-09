@@ -1,0 +1,10 @@
+{
+    "checkpoint": "linear_probing_best.pt",
+    "epoch": 17,
+    "test_size": 13483,
+    "test_loss": 0.37211220468827066,
+    "test_top1": 0.9184157848358154,
+    "test_top3": 0.971222996711731,
+    "test_top5": 0.9821256399154663,
+    "test_macro_f1": 0.9166111078630212
+}

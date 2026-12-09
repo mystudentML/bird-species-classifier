@@ -1,0 +1,36 @@
+﻿# --- Core ML & Data ---
+torch>=2.11.0
+torchvision>=0.26.0
+pandas>=2.2.0
+numpy>=1.26.0
+Pillow>=10.0.0
+matplotlib>=3.9.0
+scikit-learn>=1.5.0
+tqdm>=4.66.0
+
+# --- Hugging Face & Datasets ---
+datasets>=3.0.0
+huggingface_hub>=0.25.0
+
+# --- Augmentations ---
+albumentations>=1.4.0
+opencv-python>=4.10.0
+
+# --- Visualization & Metrics ---
+seaborn>=0.13.0
+
+# --- Configuration ---
+pyyaml>=6.0.0
+
+# --- Jupyter Book & Docs ---
+jupyter-book<2
+myst-nb<2
+sphinx-book-theme>=1.0.0
+ipykernel>=6.0.0
+
+# --- Utils ---
+nbstripout>=0.6.0
+
+# --- UI / Demo (optional) ---
+# gradio>=4.0.0
+# requests>=2.28.0

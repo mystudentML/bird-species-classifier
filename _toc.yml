@@ -1,0 +1,10 @@
+format: jb-book
+root: book/00_intro
+chapters:
+  - file: book/01_eda
+  - file: book/02_baseline
+  - file: book/03_finetuning
+  - file: book/04_pseudo_labeling
+  - file: book/05_analysis
+  - file: book/06_gradio
+  - file: book/references

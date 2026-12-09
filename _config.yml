@@ -1,0 +1,36 @@
+#######################################################################################
+# Книга
+#######################################################################################
+
+title: "Классификация видов птиц (ResNet-50)"
+author: "mystudentml"
+copyright: "2026"
+logo: ""
+
+# Отключаем выполнение ноутбуков при сборке (используем сохраненные выводы)
+execute:
+  execute_notebooks: "off"
+
+# Исключаем мусор и тяжелые папки из сборки
+exclude_patterns:
+  - "_build"
+  - ".venv"
+  - "data"
+  - "checkpoints"
+  - "logs"
+  - "src"
+  - "configs"
+  - "__pycache__"
+  - ".ipynb_checkpoints"
+  - "README.md"
+  - "requirements.txt"
+  - "requirements-cuda.txt"
+  - "Thumbs.db"
+  - ".DS_Store"
+
+# Настройки HTML
+html:
+  # use_issues_button: true
+  # use_repository_button: true
+  home_page_in_navbar: true
+  baseurl: "https://mystudentml.github.io/bird-species-classifier/" 

@@ -1,0 +1,10 @@
+{
+    "checkpoint": "pseudo_labeling_epoch13.pt",
+    "epoch": 13,
+    "test_size": 13483,
+    "test_loss": 0.32762625176126065,
+    "test_top1": 0.949417769908905,
+    "test_top3": 0.9817547798156738,
+    "test_top5": 0.9872431755065918,
+    "test_macro_f1": 0.9477659688882526
+}

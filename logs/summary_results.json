@@ -1,0 +1,41 @@
+[
+  {
+    "stage":"Linear Probing",
+    "epoch":17,
+    "top1":91.8294,
+    "top3":97.1075,
+    "top5":98.0717,
+    "macro_f1":0.9158,
+    "f1_gain":null,
+    "test_top1":91.8416,
+    "test_top5":98.2126,
+    "test_macro_f1":0.9166,
+    "val_test_gap":-0.0008
+  },
+  {
+    "stage":"Fine-tuning",
+    "epoch":18,
+    "top1":94.0667,
+    "top3":97.8616,
+    "top5":98.6032,
+    "macro_f1":0.9387,
+    "f1_gain":0.0229,
+    "test_top1":94.2372,
+    "test_top5":98.6798,
+    "test_macro_f1":0.9405,
+    "val_test_gap":-0.0018
+  },
+  {
+    "stage":"Pseudo-labeling",
+    "epoch":13,
+    "top1":94.8084,
+    "top3":98.0964,
+    "top5":98.7392,
+    "macro_f1":0.9461,
+    "f1_gain":0.0074,
+    "test_top1":94.9418,
+    "test_top5":98.7243,
+    "test_macro_f1":0.9478,
+    "val_test_gap":-0.0017
+  }
+]

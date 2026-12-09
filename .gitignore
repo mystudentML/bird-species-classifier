@@ -1,0 +1,35 @@
+﻿# Данные (только в корне проекта)
+/data/
+/datasets/
+
+# Чекпоинты моделей
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# logs/    
+runs/
+wandb/
+
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.class
+.ipynb_checkpoints/
+
+# Jupyter Book
+_build/
+
+# IDE
+.vscode/
+.idea/
+
+# ОС
+.DS_Store
+Thumbs.db

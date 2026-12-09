@@ -1,0 +1,8 @@
+﻿# Сначала берем всё из основного файла
+-r requirements.txt
+
+# Проект на локальном ПК с NVIDIA RTX использует PyTorch 2.11, который официально поддерживает Python 3.10–3.14.
+# Поскольку на Python 3.14.7 стандартная установка через pip может не подхватить CUDA-сборку, для GPU NVIDIA RTX используйте requirements-cuda.txt
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
