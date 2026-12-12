@@ -1,7 +1,7 @@
 ﻿# 🐦 Bird Species Classifier (ResNet-50)
 
 > ⚠️ **Disclaimer:**  
-> The outputs of this project — including the trained model, source code, and web interface are provided **strictly for educational and research purposes only**. They are not final product or service, have not undergone any testing.
+> The outputs of this project — including the trained model, source code and web interface are provided **strictly for educational and research purposes only**. They are not final product or service, have not undergone any testing.
 
 > ⚠️ **Отказ от ответственности:**  
 > Результаты проекта, включая обученную модель, программынй код и веб-интерфейс, предназначены **исключительно для образовательных и исследовательских целей**. Они не являются  конечным продуктом или услугой и не проходили различные испытания.
@@ -38,7 +38,7 @@
 5. **Финальный анализ результатов:** Сравнительная таблица, Кривые обучения, Grad-CAM.  
 
 
-## 📦 Модель  
+## 🤖 Модель  
 Архитектура `ResNet-50` PyTorch:  
 https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet50.html
 
@@ -46,6 +46,14 @@ https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resne
 ## 📦 Данные
 Датасет `bird-species-dataset` (Hugging Face)  
 🔗 https://huggingface.co/datasets/yashikota/birds-525-species-image-classification  
+
+**Размер датасета:**  
+- Исходные Parquet-файлы: **~1.88 ГБ**;  
+- Извлечённые изображения на диске: **~1.9 ГБ**;  
+- Общий размер папки `data/`: **~3.8 ГБ**.  
+
+**Состав:**  
+89 885 изображений, 526 классов (525 уникальных названий + 1 дубликат `ID 381`).
 
 
 ## 📂 Структура проекта
@@ -81,8 +89,8 @@ bird-species-classifier/
 [PROJECT_STATUS.md](PROJECT_STATUS.md)
 
 
-## 📂 Веса проекта
-[Google Диск, 216.5 Мб](https://drive.google.com/file/d/1qH_DlO9uGPDdsGxOw58bGOFB6WDSWp2p/)
+## ⚖️ Веса проекта
+[Google Диск, 216.5 МБ](https://drive.google.com/file/d/1qH_DlO9uGPDdsGxOw58bGOFB6WDSWp2p/)
 
 
 ## 🛠️ Используемая локальная конфигурация для проекта
