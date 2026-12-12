@@ -44,10 +44,10 @@ https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resne
 
 
 ## 📦 Данные
-Датасет `bird-species-dataset` (Hugging Face)  
+Дата сет `bird-species-dataset` (Hugging Face)  
 🔗 https://huggingface.co/datasets/yashikota/birds-525-species-image-classification  
 
-**Размер датасета:**  
+**Размер дата сета:**  
 - Исходные Parquet-файлы: **~1.88 ГБ**;  
 - Извлечённые изображения на диске: **~1.9 ГБ**;  
 - Общий размер папки `data/`: **~3.8 ГБ**.  
